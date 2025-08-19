@@ -26,6 +26,7 @@
 - [SVG Repo](https://www.svgrepo.com/)
 - [Coolors](https://coolors.co/)
 - [Project Tree Generator](https://project-tree-generator.netlify.app/)
+- [GIF maker](https://ezgif.com/maker)
 
 
 
