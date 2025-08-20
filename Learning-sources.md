@@ -6,3 +6,6 @@
 * [JUnit parameterized Tests](https://www.baeldung.com/parameterized-tests-junit-5)
 
 # Front End
+
+* [React Router](https://reactrouter.com/start/declarative/routing) 
+* [React Context](https://react.dev/reference/react/useContext)
