@@ -27,6 +27,7 @@
 - [Coolors](https://coolors.co/)
 - [Project Tree Generator](https://project-tree-generator.netlify.app/)
 - [GIF maker](https://ezgif.com/maker)
+- [React Icons](https://react-icons.github.io/react-icons/)
 
 
 
