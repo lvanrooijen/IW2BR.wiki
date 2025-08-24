@@ -28,7 +28,7 @@
 - [Project Tree Generator](https://project-tree-generator.netlify.app/)
 - [GIF maker](https://ezgif.com/maker)
 - [React Icons](https://react-icons.github.io/react-icons/)
-
+- [Text to SVG](https://text-to-svg.com/)
 
 
 
