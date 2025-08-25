@@ -41,6 +41,7 @@
 - [React Icons](https://react-icons.github.io/react-icons/)
 - [Text to SVG](https://text-to-svg.com/)
 - [Gradient Generator](https://gradient-generator.org/generator)
+- [Box shadow Generator](https://cssgenerator.pl/en/box-shadow-generator/)
 
 
 
