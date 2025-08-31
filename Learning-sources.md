@@ -4,6 +4,7 @@
 * [Spring Exception handling](https://www.baeldung.com/exception-handling-for-rest-with-spring)
 * [10 best practices Spring REST API](https://www.youtube.com/watch?v=EgQJRB9Vs3Y)
 * [JUnit parameterized Tests](https://www.baeldung.com/parameterized-tests-junit-5)
+* [Spring properties](https://www.baeldung.com/configuration-properties-in-spring-boot)
 
 # Front End
 
