@@ -88,4 +88,4 @@ IW-2-BR is an app that allows you to create an environment that represents a stu
 
 <sub>(work in progress)</sub>
 
-<img src="resources/images_gifs/demo.gif" alt="demo" width="400"/>
+<img src="https://github.com/lvanrooijen/IW2BR/blob/main/resources/images_gifs/demo.gif?raw=true" alt="demo" width="400"/>
