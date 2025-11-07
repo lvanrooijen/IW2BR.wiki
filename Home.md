@@ -33,7 +33,7 @@ IW-2-BR is an app that allows you to create an environment that represents a stu
 
 - [x] Update Environment: Environments can be updated via PATCH requests at /environments/{id}.
 
--[x] Delete Environment: Environments can be deleted via /environments/{id}.
+- [x] Delete Environment: Environments can be deleted via /environments/{id}.
 
 #### Flashcards & Flashcard Decks
 
