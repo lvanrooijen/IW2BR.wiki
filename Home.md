@@ -66,7 +66,7 @@ IW-2-BR is an app that allows you to create an environment that represents a stu
 
 - [x] Environment Helper Methods Tests.
 
-- [ ] Environment related DTO Tests
+- [x] Environment related DTO Tests
 
 #### Flashcard Decks
 
